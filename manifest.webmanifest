@@ -1,0 +1,16 @@
+{
+  "name": "日常有序｜生活與創作室",
+  "short_name": "日常有序",
+  "description": "專為夜班文學創作者打造的生活管理、時間帳本與小說進度工作站",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#141518",
+  "theme_color": "#141518",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
