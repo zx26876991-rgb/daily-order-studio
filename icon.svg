@@ -1,7 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
-  <rect width="128" height="128" rx="28" fill="#181a20" />
-  <circle cx="88" cy="40" r="18" fill="#d9a45b" opacity="0.22" />
-  <path d="M84 26a16 16 0 1 0 18 18 12 12 0 1 1-18-18z" fill="#d9a45b" />
-  <path d="M34 94l14-4 32-32-10-10-32 32-4 14z" fill="none" stroke="#ece8df" stroke-width="5.5" stroke-linejoin="round" />
-  <path d="M62 56l10 10" stroke="#d9a45b" stroke-width="5" stroke-linecap="round" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#232732" />
+      <stop offset="100%" stop-color="#13161d" />
+    </linearGradient>
+    <linearGradient id="brass" x1="18" y1="10" x2="48" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f0ca86" />
+      <stop offset="55%" stop-color="#d9a45b" />
+      <stop offset="100%" stop-color="#a9742e" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#bg)" />
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="14.25" stroke="url(#brass)" stroke-opacity="0.45" stroke-width="1.2" />
+  <circle cx="45.5" cy="18.5" r="7.5" fill="#d9a45b" fill-opacity="0.14" />
+  <path d="M46.5 12.2a6.4 6.4 0 1 0 5.3 9.9 5.2 5.2 0 1 1-5.3-9.9Z" fill="url(#brass)" />
+  <path d="M14 45.5c5.8-2.8 12.2-2.6 18 1.2 5.8-3.8 12.2-4 18-1.2" stroke="#ece8df" stroke-opacity="0.85" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M17 50.2c4.9-2 10.2-1.8 15 1.1 4.8-2.9 10.1-3.1 15-1.1" stroke="url(#brass)" stroke-opacity="0.6" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M32 14L41.2 29.8L36.2 41.2H27.8L22.8 29.8L32 14Z" fill="url(#brass)" fill-opacity="0.16" stroke="url(#brass)" stroke-width="2.1" stroke-linejoin="round" />
+  <path d="M32 14.5V28.5" stroke="url(#brass)" stroke-width="1.6" stroke-linecap="round" />
+  <circle cx="32" cy="30.8" r="2.2" fill="url(#brass)" />
+  <path d="M27.2 41.2H36.8" stroke="#ece8df" stroke-opacity="0.7" stroke-width="1.6" stroke-linecap="round" />
 </svg>
