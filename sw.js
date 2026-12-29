@@ -1,4 +1,4 @@
-const CACHE_NAME = 'daily-order-studio-shell-v1';
+const CACHE_NAME = 'daily-order-studio-shell-v2';
 const SHELL_FILES = [
   './',
   './index.html',
